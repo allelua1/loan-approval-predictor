@@ -1,0 +1,79 @@
+{
+  "model": "XGBoost (tuned) pipeline",
+  "positive_class": "approved",
+  "approved_label_in_original_data": 1,
+  "threshold": 0.41,
+  "categories": {
+    "Education": [
+      "Associate",
+      "Bachelor",
+      "Doctorate",
+      "High School",
+      "Master"
+    ],
+    "Home Onwership": [
+      "MORTGAGE",
+      "OTHER",
+      "OWN",
+      "RENT"
+    ],
+    "Loan Intent": [
+      "DEBTCONSOLIDATION",
+      "EDUCATION",
+      "HOMEIMPROVEMENT",
+      "MEDICAL",
+      "PERSONAL",
+      "VENTURE"
+    ]
+  },
+  "ranges": {
+    "Age": {
+      "min": 20.0,
+      "max": 78.0,
+      "median": 26.0
+    },
+    "Person Income": {
+      "min": 16118.0,
+      "max": 282277.0,
+      "median": 67018.5
+    },
+    "Employee Experience": {
+      "min": 0.0,
+      "max": 58.0,
+      "median": 4.0
+    },
+    "Loan Amount": {
+      "min": 1307.0,
+      "max": 35000.0,
+      "median": 8000.0
+    },
+    "Loan interest Rate": {
+      "min": 5.42,
+      "max": 20.0,
+      "median": 11.01
+    },
+    "Credit History": {
+      "min": 2.0,
+      "max": 30.0,
+      "median": 4.0
+    },
+    "Credit Score": {
+      "min": 390.0,
+      "max": 784.0,
+      "median": 640.0
+    }
+  },
+  "test_metrics": {
+    "Accuracy": 0.9328,
+    "Precision": 0.8542,
+    "Recall": 0.841,
+    "F1": 0.8476,
+    "ROC-AUC": 0.9788,
+    "PR-AUC": 0.9415
+  },
+  "n_train": 34600,
+  "versions": {
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.4.1"
+  }
+}
