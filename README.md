@@ -2,7 +2,7 @@
 
 A machine-learning web app that estimates whether a loan application is likely to be **approved**, and explains which factors drove the result.
 
-**Live demo:** `<paste your deployed URL here>`
+**Live demo:** `(https://loan-approval-predictor-gq5fyt6p2s7igjawm7sbat.streamlit.app/#loan-request)`
 
 ## What it does
 
